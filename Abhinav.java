@@ -22,7 +22,7 @@ class wheel extends vehicle{
 
 public class Abhinav{
 
-    public static void main(String[] args) {
+    void main(String[] args) {
         wheel c1 = new wheel();
         c1.speed();
         c1.mileage();
