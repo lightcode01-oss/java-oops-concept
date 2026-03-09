@@ -14,9 +14,9 @@ class Dog extends Animal {
 }
 
 // Main class
-public class Test {
+public class overriding {
     public static void main(String[] args) {
-        Animal obj = new Dog();   // Parent reference, child object
-        obj.sound();              // Calls Dog's sound() method
+        Animal obj = new Dog(); // Parent reference, child object
+        obj.sound(); // Calls Dog's sound() method
     }
 }
